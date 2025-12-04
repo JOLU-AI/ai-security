@@ -1,5 +1,6 @@
-# AI Security
-
+<div align="center"> <img alt="AI Security" src="AISecurityLogo.png" width="200" /> </div> 
+<div align="center"></div>
+<br>
 A curated collection of AI security resources, tools, frameworks, and research. 
 This project provides comprehensive guidance for securing AI/ML systems, from
 traditional machine learning to large language models and autonomous agents.
@@ -10,9 +11,9 @@ governance.
 
 ## Contents
 
-*   [Learning Resources](docs/learning. md)
+*   [Learning Resources](docs/learning.md)
 *   [Governance & Standards](docs/governance.md)
-*   [Offensive Security](docs/offensive. md)
+*   [Offensive Security](docs/offensive.md)
 *   [Defensive Security](docs/defensive.md)
 *   [Research Papers](docs/research.md)
 *   [Tools](docs/tools.md)
@@ -103,7 +104,7 @@ For practical learning:
 
 *   [OWASP AI Exchange](https://genai.owasp.org/)
 *   [Anthropic Claude Code Security Review](https://github.com/anthropics/claude-code-security-review)
-*   [Dropbox LLM Security](https://github. com/dropbox/llm-security)
+*   [Dropbox LLM Security](https://github.com/dropbox/llm-security)
 
 ## Contributing
 
